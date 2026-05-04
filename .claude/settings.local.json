@@ -7,7 +7,14 @@
       "Bash(git -C /Users/iconica/Downloads/uigen add .)",
       "Bash(git -C /Users/iconica/Downloads/uigen commit -m \"Initial commit\")",
       "Bash(git -C /Users/iconica/Downloads/uigen branch -M main)",
-      "Bash(git -C /Users/iconica/Downloads/uigen push -u origin main)"
+      "Bash(git -C /Users/iconica/Downloads/uigen push -u origin main)",
+      "Bash(git -C /Users/iconica/Downloads/uigen remote set-url origin git@github.com:le0d3vw0rks/ClaudeLearning.git)",
+      "Bash(ssh-keyscan github.com)",
+      "Bash(git -C /Users/iconica/Downloads/uigen status)",
+      "Bash(git -C /Users/iconica/Downloads/uigen log --oneline -5)",
+      "Bash(git -C /Users/iconica/Downloads/uigen branch -a)",
+      "Bash(git -C /Users/iconica/Downloads/uigen add .claude/settings.local.json)",
+      "Bash(git -C /Users/iconica/Downloads/uigen commit -m \"Update Claude settings\")"
     ]
   }
 }
