@@ -2,6 +2,8 @@
 
 AI-powered React component generator with live preview.
 
+> Learning project by Leo Ramos — practicing Git workflows with Claude Code.
+
 ## Prerequisites
 
 - Node.js 18+
