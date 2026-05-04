@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh)",
+      "Bash(bash)",
+      "Bash(git -C /Users/iconica/Downloads/uigen pull origin main)",
+      "Bash(git -C /Users/iconica/Downloads/uigen add .)",
+      "Bash(git -C /Users/iconica/Downloads/uigen commit -m \"Initial commit\")",
+      "Bash(git -C /Users/iconica/Downloads/uigen branch -M main)",
+      "Bash(git -C /Users/iconica/Downloads/uigen push -u origin main)"
+    ]
+  }
+}
